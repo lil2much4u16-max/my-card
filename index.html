@@ -1,0 +1,96 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  /* 之前定义的 .my-link 和 .card 样式保持不变... */
+
+  /* ✨ 新增：定义列表项的基础样式 */
+  li {
+    list-style: none; /* 去掉默认的小圆点，我们用表情替代 */
+    padding: 5px 0;
+    transition: all 0.2s ease; /* 让文字变化变平滑 */
+    cursor: pointer; /* 鼠标指上去变小手图标 */
+  }
+
+  /* ✨ 新增：当鼠标指在具体的列表项上时 */
+  li:hover {
+    color: #e64a19; /* 变成深橙红色，更有食欲 */
+    transform: scale(2) translateX(10px); /* 放大 2 倍并向右移动 10 像素 */
+    font-weight: bold;
+  }
+ img:hover {
+  transform: scale(2); /* 悬停时放大 2 倍 */
+  transition: 0.3s;      /* 让放大过程更平滑 */
+},,11:31 2026/2/311:31 2026/2/3
+</style>
+
+<body style="text-align:center;background-color:#f0f0f0;">
+
+  <h1 style="color:darkblue;">[个人]的名片</h1>
+
+  <p style="color:red;">目标：<b>从零开始掌握编程</b></p>
+
+ <div class="card" style="background-color:white; border:1px solid #ccc; padding:20px; width:90%; max-width:500px; margin:20px auto;">
+  <h3 style="margin-top:0;">我的技能清单:</h3>
+  <ul style="text-align:left;">
+    <li>修改HTML标签</li>
+    <li>设置文字颜色</li>
+    <li><b style="color:green;">处理超链接样式</b></li>
+  </ul>
+</div>
+
+  <br><br>
+
+  <a href="https://www.baidu.com" class="my-link"> 🌐 我的主页 </a>
+
+</body>
+
+<div class="card" style="background-color: #e3f2fd; border-radius: 15px; padding: 20px; margin: 20px auto; width: 90%; max-width: 600px; border-left: 10px solid #2196f3; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <h2 style="color: #0d47a1; margin-top: 0;"> 👤 关于我 </h2>
+  <p> 正在学习AI相关的技术知识。 </p>
+</div>
+
+<div class="card" style="background-color: #fff4e6; border: 3px double #ff922b; border-radius: 15px; padding: 20px; margin: 20px auto; width: 90%; max-width: 600px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <h2 style="color: #f57f17;"> 🍱 我请您吃： </h2>
+  <div style="display: flex; justify-content: space-around; text-align: left;">
+    <ul style="text-align:left; padding-left: 0;">
+  <li onclick="orderFood('蒸羊羔')"> 蒸羊羔 🐑 </li>
+  <li onclick="orderFood('蒸熊掌')"> 蒸熊掌 🐾 </li>
+  <li onclick="orderFood('蒸鹿尾')"> 蒸鹿尾 🦌 </li>
+  <li onclick="orderFood('烧花鸭')"> 烧花鸭 🦆 </li>
+  </ul>
+    <ul>
+  <li onclick="orderFood('蒸羊羔')"> 烧雏鸡 🐥 </li>
+  <li onclick="orderFood('蒸熊掌')"> 烧子鹅 🦢 </li>
+  <li onclick="orderFood('蒸鹿尾')"> 卤煮火烧 🍲 </li>
+  <li onclick="orderFood('烧花鸭')"> 酱鸡腊肉 🥩 </li>
+    </ul>
+  </div>
+  <p style="font-style: italic; color: #7f8c8d;"> ...以及更多满汉全席佳肴！
+     <a href="https://zhuanlan.zhihu.com/p/374319680" target="_blank" class="my-link" style="font-size: 14px; margin-left: 10px;"> 
+    查看完整菜单 ➔ 
+    </a>
+</p>
+</div>
+
+<div style="margin-top:30px;border-top:2px solid #eee;padding-top:20px;">
+  <h3> 💻我的近期作品 </h3>
+  <img src="近期作品.jpg" 
+     alt="我的头像" 
+     onclick="alert('感谢观看我的作品，我会继续努力学习 AI 相关技术知识的！')" 
+     style="width: 150px; border-radius: 50%; cursor: pointer;">
+  <p>这是我正在学习制作的网页项目</p>
+      
+</div>
+
+<div style="background-color: #ffffff; border: 1px dashed #bbb; padding: 15px; margin: 20px auto; max-width: 600px;">
+  <h3 style="margin-top: 0;"> 📞 联系方式 </h3>
+  <p> 📧 邮箱：<a href="mailto:yourname@example.com" class="my-link">yourname@example.com</a> </p>
+  <p> 📱 电话：123-4567-8901 </p>
+  <p> 📍 地址：中国  </p>
+</div>
+
+<script>
+	// 这是一个函数，专门用来“说话”
+	function orderFood(foodName){
+	  alert("好嘞！这就给您准备：" + doodName + "!😋");
+	}
+</script>
